@@ -21,13 +21,13 @@ Ce guide détaille **toutes les étapes exactes** à suivre depuis la création 
 1. Connectez-vous sur [https://github.com](https://github.com).
 2. Cliquez sur le bouton **`+`** (en haut à droite) → **New repository**.
 3. Remplissez les champs :
-   - **Repository name** : par exemple `MBD-DeepLearning-Lab4-AE-VAE-GAN` (ou `atelier4-deep-learning`).
-   - **Description** : `Lab 4 Deep Learning (Master MBD) - Auto-Encoder, Variational Auto-Encoder (MNIST) & DCGAN (Abstract Art Gallery) with PyTorch`.
+   - **Repository name** : par exemple `LSI-DeepLearning-Lab4-AE-VAE-GAN` (ou `atelier4-deep-learning`).
+   - **Description** : `Lab 4 Deep Learning (Cycle d'Ingénieur LSI) - Auto-Encoder, Variational Auto-Encoder (MNIST) & DCGAN (Abstract Art Gallery) with PyTorch`.
    - **Visibility** : **Public** (pour que le professeur puisse le consulter facilement).
    - **IMPORTANT** : Ne cochez **NI** *Add a README file*, **NI** *Add .gitignore*, **NI** *Choose a license* (car nous avons déjà créé ces fichiers localement dans `atelier4/`).
 4. Cliquez sur **Create repository**.
 5. Copiez l'URL HTTPS (ou SSH) du dépôt qui s'affiche, par exemple :
-   `https://github.com/<votre-username>/MBD-DeepLearning-Lab4-AE-VAE-GAN.git`
+   `https://github.com/<votre-username>/LSI-DeepLearning-Lab4-AE-VAE-GAN.git`
 
 ---
 
@@ -53,7 +53,7 @@ git add .
 git commit -m "Initial setup: repo structure, AE/VAE & DCGAN notebooks and models"
 
 # 5. Lier le dépôt distant GitHub (remplacez l'URL par la vôtre)
-git remote add origin https://github.com/<votre-username>/MBD-DeepLearning-Lab4-AE-VAE-GAN.git
+git remote add origin https://github.com/<votre-username>/LSI-DeepLearning-Lab4-AE-VAE-GAN.git
 
 # 6. Pousser sur GitHub
 git push -u origin main

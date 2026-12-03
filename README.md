@@ -1,7 +1,7 @@
 # Lab 4 — Generative Deep Learning with PyTorch (AE, VAE & DCGAN)
 
 **Université Abdelmalek Essaadi — Faculté des Sciences et Techniques de Tanger (FSTT)**  
-**Département Génie Informatique — Master MBD — Module : Deep Learning**  
+**Département Génie Informatique — Cycle d'Ingénieur LSI — Module : Deep Learning**  
 **Encadrant :** Pr. ELAACHAK Lotfi  
 **Étudiant :** *(À compléter : Votre Nom & Prénom)*
 
