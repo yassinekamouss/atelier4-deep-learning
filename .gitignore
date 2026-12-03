@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (lourds, ne pas pousser sur GitHub)
+data/
+datasets/
+MNIST/
+abstract-art-gallery/
+*.zip
+*.tar.gz
+*.gz
+
+# Checkpoints / poids lourds (optionnel : commenter si vous voulez garder de petits modèles)
+checkpoints/
+*.pth
+*.pt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Specifications file
+Atelier4.md
